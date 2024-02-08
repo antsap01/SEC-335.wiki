@@ -15,3 +15,10 @@ This nmap scan is performing an nslookup on a range of IP addresses, the DNS ser
 ![image](https://github.com/antsap01/SEC-335/assets/113813026/f582b3bd-2020-4253-ac58-204a29f77b21)
 
 This line of commands takes a file and parses it to extract only IP addresses from the file as well as their associated domain name. 
+
+Source code
+
+
+Reflection:
+
+This lab was a little bit difficult only because some of the deliverables required commands that were long so which made me go back and learn some old knowledge that I've forgotten in past classes. However; it is a good thing because I was able to refresh my memory on some of the basic commands and relearn how they work. Such as AWK, nmap (and it's swithces), and relearning how to properly parse a file to get a certain output 
