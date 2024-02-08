@@ -11,3 +11,7 @@ This line of commands takes the output of the file, the output of the last comma
 ![image](https://github.com/antsap01/SEC-335/assets/113813026/cd98e370-6887-4cf0-b77c-af79d2670bb6)
 
 This nmap scan is performing an nslookup on a range of IP addresses, the DNS server is 10.0.5.22 as indicated in the switch. The command is run and the awk command allows to output to only print the 5 and 6th line of the original output. The grep is looking for any responsive servers by searching for the common domain name that is associated with responsive IP addresses. 
+
+![image](https://github.com/antsap01/SEC-335/assets/113813026/f582b3bd-2020-4253-ac58-204a29f77b21)
+
+This line of commands takes a file and parses it to extract only IP addresses from the file as well as their associated domain name. 
