@@ -10,11 +10,22 @@ The -m and -x switches allows rsmangler password sizes to be between 9 and 12 ch
 
 DIRB is a web content scanner. looks for existing or hidden webojects. 
 
-* **Installing dirb/updating dirb**
+**Installing dirb/updating dirb**
 
 _sudo apt update_
 
 _sudo apt install dirb -y_
 
-* **using dirb** 
+**using dirb** 
+
+sytax for dirb: 
+
+_dirb (website url) -options_
+
+one option that was used is -r which turns of recursion. 
+
+use _man dirb_ to learn more about dirb 
+
+
+
 
