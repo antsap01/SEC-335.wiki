@@ -1,3 +1,16 @@
+## cewl 
+
+you can use cewl to search the contents of a webpage. to use cewl use a syntax that looks like this: 
+
+cewl http://(webaddress) 
+
+example: 
+
+![image](https://github.com/antsap01/SEC-335/assets/113813026/7469f725-7e98-460f-8a1b-7765efe90779)
+
+the -d switch tells cewl to search the webpage down to 3 urls. without specifying the depth it will only to a depth of 2 (this is the default). 
+
+
 ## RSMANGLER
 
 RSMANGLER syntax: 
@@ -39,6 +52,18 @@ in this hydra is being used to bypass a protected directory. the http-get tells 
 **using hydra to find ssh passwords**
 
 ![image](https://github.com/antsap01/SEC-335/assets/113813026/d98249e2-fd94-4d91-bfd0-0d4ed5ea6207)
+
+if successful you should see an output like this: 
+
+![image](https://github.com/antsap01/SEC-335/assets/113813026/e920d327-b6b6-4755-b001-0cb5fba59cf3)
+
+if you don't see a password this could mean that hydra didn't find any passwords associated with that user
+
+
+
+
+
+
 
 
 
