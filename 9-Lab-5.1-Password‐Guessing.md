@@ -38,6 +38,9 @@ in this hydra is being used to bypass a protected directory. the http-get tells 
 
 **using hydra to find ssh passwords**
 
+![image](https://github.com/antsap01/SEC-335/assets/113813026/d98249e2-fd94-4d91-bfd0-0d4ed5ea6207)
+
+
 
 
 
