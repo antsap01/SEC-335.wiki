@@ -26,6 +26,20 @@ one option that was used is -r which turns of recursion.
 
 use _man dirb_ to learn more about dirb 
 
+## Hydra, using it to bypass admin directory and find ssh passwords 
+
+**bypass authentication on the protected directory using hydra**
+
+use this syntax: 
+
+![image](https://github.com/antsap01/SEC-335/assets/113813026/c82b99cc-c965-43fd-9d4e-31eb2650492e)
+
+in this hydra is being used to bypass a protected directory. the http-get tells hydra to perform a http-get command so it can match passwords that are used to get into the protect directory. -m tell hydra that the directory it is search for in /admin. Without the -m the default would be "/" and it would generate false positives. 
+
+**using hydra to find ssh passwords**
+
+
+
 
 
 
