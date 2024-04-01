@@ -10,4 +10,16 @@ Once this is complete you can run these command to get a user from the command:
 
 ![image](https://github.com/antsap01/SEC-335/assets/113813026/55c5eb93-c8a3-486c-911d-490d4feddfa5)
 
+## Changing ownerships of programs
+
+In this case we are changing the programs permission to be owned by the user root and the group root 
+
+To do this we need to run this command: 
+
+![image](https://github.com/antsap01/SEC-335/assets/113813026/3d31064a-4394-4a1e-9138-f417b8253930)
+
+This will change the permissions to look like this: 
+
+![image](https://github.com/antsap01/SEC-335/assets/113813026/4b0fb2ec-357f-4112-aef6-448986287da5)
+
 
