@@ -22,4 +22,16 @@ This will change the permissions to look like this:
 
 ![image](https://github.com/antsap01/SEC-335/assets/113813026/4b0fb2ec-357f-4112-aef6-448986287da5)
 
+## Method for finding all suid programs across a kali system
+
+To do this run a command that looks like this: 
+
+![image](https://github.com/antsap01/SEC-335/assets/113813026/c79ed00b-2582-40e5-b382-13c4750ebc2b)
+
+The output should spit out all the programs that have SUID permissions. Here is an example: 
+
+![image](https://github.com/antsap01/SEC-335/assets/113813026/767bc3de-dd81-4b7e-91ba-1699add9d577)
+
+
+
 
