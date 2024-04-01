@@ -32,6 +32,17 @@ The output should spit out all the programs that have SUID permissions. Here is 
 
 ![image](https://github.com/antsap01/SEC-335/assets/113813026/767bc3de-dd81-4b7e-91ba-1699add9d577)
 
+This can be used to hunt down some SUID programs that are hidden on a system
+
+## Finding world writable files: 
+
+To find any world writable files on a system use the following command:
+
+`find / -perm /o=w`
+
+you can use swithces such a type followed along with f or d to look for files or directories: for example, this command looked for world writable files:
+
+![image](https://github.com/antsap01/SEC-335/assets/113813026/5b269fc4-a714-4eff-adc6-c75135ad5987)
 
 
 
