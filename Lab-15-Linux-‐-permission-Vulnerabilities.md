@@ -1,0 +1,13 @@
+## SUID programs 
+
+Create this program and compile it with gcc 
+
+![image](https://github.com/antsap01/SEC-335/assets/113813026/7a359444-b71f-47b2-ba5b-66e4e1a34395)
+
+![image](https://github.com/antsap01/SEC-335/assets/113813026/58f2d97a-8121-49eb-b0f4-81847b886013)
+
+Once this is complete you can run these command to get a user from the command: 
+
+![image](https://github.com/antsap01/SEC-335/assets/113813026/55c5eb93-c8a3-486c-911d-490d4feddfa5)
+
+
