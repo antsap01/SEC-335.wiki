@@ -44,5 +44,8 @@ Now enter the session number that was just opened, do this by running the follow
 
 You can now run getuid and it should show www-data
 
+Run _shell_ and then run _python3 -c 'import pty; pty.spawn("/bin/bash")'_ to get a more sophisticated shell. Once this is run, you have gained compromise inside the machine. Now you can find the user-flag and root-flag 
+
+![image](https://github.com/antsap01/SEC-335/assets/113813026/dffe972e-4997-4cb0-bddb-c2401d55770b)
 
 
