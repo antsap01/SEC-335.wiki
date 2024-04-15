@@ -38,5 +38,11 @@ If successful, the output will look like this
 
 ![image](https://github.com/antsap01/SEC-335/assets/113813026/193c32be-dd42-4ccb-9402-c8c4ca570185)
 
+Now enter the session number that was just opened, do this by running the following command: 
+
+![image](https://github.com/antsap01/SEC-335/assets/113813026/056ac668-ac3d-4e11-8a6e-fec9cdd5678c)
+
+You can now run getuid and it should show www-data
+
 
 
