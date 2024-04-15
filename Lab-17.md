@@ -24,4 +24,19 @@ Then run this command to use the exploit:
 
 ![image](https://github.com/antsap01/SEC-335/assets/113813026/de080d85-177e-447d-b37d-92d21d784a5f)
 
+Once this command is successfully, run _options_ to see the options for the exploit
+
+![image](https://github.com/antsap01/SEC-335/assets/113813026/e616239f-19c9-486b-9f40-a96c70d0f34f)
+
+Now we have to change some options so this exploit works, to do this run these commands 
+
+![image](https://github.com/antsap01/SEC-335/assets/113813026/c0d25144-3e4b-410f-aecc-2c08a8e8c088)
+
+Once the new options are set, run _exploit_
+
+If successful, the output will look like this 
+
+![image](https://github.com/antsap01/SEC-335/assets/113813026/193c32be-dd42-4ccb-9402-c8c4ca570185)
+
+
 
