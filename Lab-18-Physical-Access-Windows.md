@@ -23,6 +23,16 @@ Once in the Kali box run the command below
 
 **moving cmd.exe to util**
 
+To do this, first copy or move Utilman.exe into another file so that it doesn't get deleted during the next step. 
+
+Do this by running **mv Utilman.exe _new file name_**
+
+after this is done, copy the cmd.exe file into utilman.exe. Do this by using **cp cmd.exe utilman.exe**
+
+Once this is done, detach the Kali ISO from the windows vm and then launch the windows vm as normal 
+
+After this is done, you should be able to open up an administrative command line at the login screen by using CTRL + U or pressing the Ease of Access button. This should pop up
+
 ![image](https://github.com/antsap01/SEC-335/assets/113813026/c213e055-13d0-4652-9029-d3d78afdde30)
 
 
