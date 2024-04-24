@@ -41,3 +41,7 @@ After this is done, you should be able to open up an administrative command line
 ![image](https://github.com/antsap01/SEC-335/assets/113813026/e247e83d-6451-45bb-9ac8-6fa2be2d3573)
 
 ![image](https://github.com/antsap01/SEC-335/assets/113813026/f9a19fba-6193-4665-b467-e102ede23767)
+
+Reflection: 
+
+This lab was helpful in understanding how physical access works, though I know this is usually done with physical computers rather than VM. Seeing that you can Boot a Kali box from the windows OS and move .exe files to other location to gain administrative privilege's was interesting because it made gaining initial compromise to the machine easier. I was able to create a user and add them into the administrative group after moving the cmd.exe file to the utilman.exe file. This lab was straight forward as well as it wasn't hard to grasp the content of the lab
